@@ -1,0 +1,167 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0f7fa;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.formulario2 {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Títulos */
+h1 {
+    text-align: center;
+    color: #00796b;
+    margin-bottom: 30px;
+}
+
+/* Formularios */
+form {
+    max-width: 500px;
+    margin: 0 auto 40px auto;
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #004d40;
+}
+
+/* Inputs de texto y numéricos */
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #b2dfdb;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #00796b;
+    outline: none;
+}
+
+/* Botones comunes */
+button, input[type="submit"], input[type="button"], .button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #00796b;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+/* Hover para todos */
+button:hover, input[type="submit"]:hover, input[type="button"]:hover, .button:hover {
+    background-color: #004d40;
+}
+
+/* Contenedor de botones en formularios para que estén en fila con espacio */
+.form-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-start; /* o center si prefieres */
+    margin-top: 20px;
+}
+
+/* Para el link Nuevo Cliente en index.xhtml que tiene clase .button */
+.button {
+    padding: 12px 30px;
+    background-color: #00796b;
+    color: white !important;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #004d40;
+}
+
+
+/* Tabla de datos */
+table {
+    width: 90%;
+    margin: 0 auto 50px auto;
+    border-collapse: collapse;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Encabezado tabla */
+th {
+    background-color: #00796b;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-size: 18px;
+}
+
+/* Celdas */
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+    font-size: 16px;
+    color: #555;
+}
+
+/* Filas alternadas */
+tr:nth-child(even) {
+    background-color: #f1f8f7;
+}
+
+/* Enlaces de acción */
+a, .commandLink {
+    color: #00796b;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+a:hover, .commandLink:hover {
+    text-decoration: underline;
+    color: #004d40;
+}
+
+/* Para los enlaces en la columna acciones que tienen barra vertical */
+td:last-child {
+    white-space: nowrap;
+}
+
+/* Separador entre enlaces */
+td:last-child a:not(:last-child)::after {
+    content: " | ";
+    padding: 0 5px;
+    color: #999;
+}

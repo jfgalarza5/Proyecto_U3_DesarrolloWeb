@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+
+<h:head>
+    <title>Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+</h:head>
+
+<h:body class="bg-gradient-to-br from-gray-100 to-gray-200 min-h-screen flex items-center justify-center">
+
+    <div class="w-full max-w-md bg-white rounded-2xl shadow-xl p-8">
+        <h1 class="text-3xl font-bold text-center text-gray-800 mb-6">Iniciar Sesión</h1>
+
+        <h:form>
+
+            <!-- Usuario -->
+            <div class="mb-4">
+                <h:outputLabel for="username" value="Usuario" styleClass="block text-gray-700 font-medium mb-2" />
+                <h:inputText id="username" value="#{sessionBean.username}" required="true"
+                             styleClass="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" />
+            </div>
+
+            <!-- Contraseña -->
+            <div class="mb-6">
+                <h:outputLabel for="password" value="Contraseña" styleClass="block text-gray-700 font-medium mb-2" />
+                <h:inputSecret id="password" value="#{sessionBean.password}" required="true"
+                               styleClass="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" />
+            </div>
+
+            <!-- Mensajes de error -->
+            <h:messages globalOnly="true" layout="table" styleClass="text-red-600 mb-4 text-center" />
+            <h:message for="username" styleClass="text-red-600 mb-2 block" />
+            <h:message for="password" styleClass="text-red-600 mb-2 block" />
+
+            <!-- Botones -->
+            <div class="flex justify-between">
+                <!-- Ingresar -->
+                <h:commandButton value="Ingresar" action="#{sessionBean.login}"
+                                 styleClass="px-6 py-2 bg-blue-600 text-white font-medium rounded-lg shadow hover:bg-blue-700 transition-all" />
+
+                <!-- Ir a registro -->
+                <h:link value="Registrarse" outcome="registro.xhtml"
+                        styleClass="px-6 py-2 bg-green-600 text-white font-medium rounded-lg shadow hover:bg-green-700 transition-all" />
+            </div>
+
+        </h:form>
+
+        <p class="mt-6 text-center text-gray-500 text-sm">
+            2025 Mi Aplicación de Notas
+        </p>
+    </div>
+
+</h:body>
+</html>
